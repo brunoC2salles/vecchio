@@ -10,7 +10,7 @@ const perguntas = [
   },
   {
     q: "Quais os dias e horários?",
-    a: "A próxima turma acontece em 12 e 13 de dezembro, das 10h às 14h, com 8 vagas.",
+    a: "A próxima turma será anunciada em breve. Entre na lista de espera para ser avisado das datas.",
   },
   {
     q: "Onde é realizado o curso?",

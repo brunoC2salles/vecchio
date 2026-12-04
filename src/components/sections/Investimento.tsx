@@ -67,7 +67,7 @@ export async function Investimento() {
           <p className="text-rosso font-display text-sm">Turmas</p>
           {datas.length === 0 ? (
             <p className="text-paper mt-2 text-lg leading-snug">
-              12 e 13 de dezembro, das 10h às 14h.
+              Próxima turma em breve.
             </p>
           ) : (
             <>

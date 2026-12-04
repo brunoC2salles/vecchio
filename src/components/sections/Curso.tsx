@@ -9,7 +9,7 @@ const fotos = [
 ];
 
 const detalhes = [
-  { label: "Quando", valor: "Próxima turma: 12 e 13 de dezembro, das 10h às 14h." },
+  { label: "Quando", valor: "Próxima turma em breve. Entre na lista de espera para ser avisado." },
   { label: "Onde", valor: "Pizzaria Vecchio Napoletana — Rua Silva Jardim 1043, Santa Maria/RS" },
   { label: "Conduzido por", valor: "Chef pizzaiolo Lucas Molz Lara, certificado AVPN" },
 ];
